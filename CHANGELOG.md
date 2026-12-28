@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.16.0](https://github.com/aimuzov/wodlog/compare/v1.15.5...v1.16.0) (2026-12-28)
+
+
+### Features
+
+* **deploy:** publish Wodlog images from GitHub Actions ([#64](https://github.com/aimuzov/wodlog/issues/64)) ([bc36ba8](https://github.com/aimuzov/wodlog/commit/bc36ba866bfa0fe9f35ee9093a23e1a55d626e7c))
+
+
+### Bug Fixes
+
+* **deps:** update astro and svelte ([#70](https://github.com/aimuzov/wodlog/issues/70)) ([4295531](https://github.com/aimuzov/wodlog/commit/4295531ccb8236535f4ed4a6f99d3e320bbf18f2))
+* **deps:** update astro and svelte ([#73](https://github.com/aimuzov/wodlog/issues/73)) ([47d7211](https://github.com/aimuzov/wodlog/commit/47d72115e6096d587b3916b39e77bc45355ad0f4))
+
 ## [1.15.5](https://github.com/aimuzov/wodlog/compare/v1.15.4...v1.15.5) (2026-10-28)
 
 
